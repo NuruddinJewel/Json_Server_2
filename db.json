@@ -1,0 +1,92 @@
+{
+    "courses": [
+        {
+            "id": 1,
+            "title": "Complete Web Development Bootcamp",
+            "instructor": "John Doe",
+            "duration": "20 hours",
+            "rating": 4.8,
+            "level": "Beginner",
+            "description": "Learn full-stack web development from scratch, covering HTML, CSS, JavaScript, React, and Node.js.",
+            "image": "https://i.postimg.cc/example-course1.png",
+            "category": "Development"
+        },
+        {
+            "id": 2,
+            "title": "Machine Learning A-Z",
+            "instructor": "Sarah Chen",
+            "duration": "35 hours",
+            "rating": 4.9,
+            "level": "Intermediate",
+            "description": "Master machine learning algorithms and build real-world AI models using Python, scikit-learn, and TensorFlow.",
+            "image": "https://i.postimg.cc/example-course2.png",
+            "category": "Data Science"
+        },
+        {
+            "id": 3,
+            "title": "UI/UX Design Masterclass",
+            "instructor": "Emily Rivera",
+            "duration": "18 hours",
+            "rating": 4.7,
+            "level": "Beginner",
+            "description": "Design beautiful, user-centered digital experiences using Figma, wireframing, and prototyping techniques.",
+            "image": "https://i.postimg.cc/example-course3.png",
+            "category": "Design"
+        },
+        {
+            "id": 4,
+            "title": "AWS Cloud Practitioner Essentials",
+            "instructor": "Michael Torres",
+            "duration": "25 hours",
+            "rating": 4.6,
+            "level": "Beginner",
+            "description": "Get certified in AWS cloud fundamentals including EC2, S3, Lambda, and core cloud architecture concepts.",
+            "image": "https://i.postimg.cc/example-course4.png",
+            "category": "Cloud Computing"
+        },
+        {
+            "id": 5,
+            "title": "Advanced React & Redux",
+            "instructor": "David Kim",
+            "duration": "22 hours",
+            "rating": 4.8,
+            "level": "Advanced",
+            "description": "Deep dive into React hooks, context API, Redux Toolkit, and performance optimization for production apps.",
+            "image": "https://i.postimg.cc/example-course5.png",
+            "category": "Development"
+        },
+        {
+            "id": 6,
+            "title": "Cybersecurity Fundamentals",
+            "instructor": "Natasha Patel",
+            "duration": "30 hours",
+            "rating": 4.7,
+            "level": "Intermediate",
+            "description": "Understand ethical hacking, network security, cryptography, and how to defend systems against cyber threats.",
+            "image": "https://i.postimg.cc/example-course6.png",
+            "category": "Security"
+        },
+        {
+            "id": 7,
+            "title": "Digital Marketing & SEO Mastery",
+            "instructor": "Laura Bennett",
+            "duration": "15 hours",
+            "rating": 4.5,
+            "level": "Beginner",
+            "description": "Grow brands online through SEO, Google Ads, social media marketing, email campaigns, and analytics.",
+            "image": "https://i.postimg.cc/example-course7.png",
+            "category": "Marketing"
+        },
+        {
+            "id": 8,
+            "title": "iOS App Development with Swift",
+            "instructor": "James Nguyen",
+            "duration": "28 hours",
+            "rating": 4.6,
+            "level": "Intermediate",
+            "description": "Build and publish professional iOS applications using Swift, SwiftUI, Xcode, and Apple's latest frameworks.",
+            "image": "https://i.postimg.cc/example-course8.png",
+            "category": "Mobile Development"
+        }
+    ]
+}
